@@ -143,6 +143,7 @@ void Strcpy(String &s1,const String &s2)
         int i;
         for(i=0;s2.str[i];i++)
                 s1.str[i] = s2.str[i];
+        s1.str[i]='\0';
 }
 
 
@@ -152,6 +153,7 @@ void Strncpy(String &s1,const String &s2,int n)
         int i;
         for(i=0;i<n;i++)
                 s1.str[i] = s2.str[i];
+        s1.str[i]='\0';
 }
 
 
